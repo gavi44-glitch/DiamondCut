@@ -1,0 +1,531 @@
+#header {
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    left: 0;
+    height: 10vw; 
+    z-index: 1; 
+}
+#logo {
+    position: fixed;
+    top: 2.75vw; 
+    left: 3vw; 
+    width: 18.23vw; 
+    z-index: 2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header_font{
+    left : 17.71vw;
+}
+
+#logo:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 0.52vw rgba(0, 0, 0, 0.3); 
+}
+
+#tagline {
+    position: fixed;
+    z-index: 2;
+    top: 6.5vw; 
+    left: 3vw; 
+    width: 26.04vw; 
+}
+
+.content{
+    position : absolute;
+    top: 12vw;
+
+    #car-civic, #car-porche, #car-phantom, #car-bugatti {
+        position: absolute; 
+        width: 65vw;
+        height: 31.25vw; 
+        left: 17vw; 
+        right: 15.63vw; 
+    }
+}
+
+.footer_all{
+    position: fixed;
+    top: 143vw; 
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+#footer{
+    height: 40vw;
+    top: 140vw;
+}
+
+#ikon-aboutus {
+    position: fixed;
+    z-index: 5;
+    top: 149vw; 
+    width: 12vw; 
+    left: 5vw ;  
+    height : 12vw;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#ikon-aboutus:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 0.52vw rgba(0, 0, 0, 0.3); 
+}
+
+#ikon-sosmed {
+    position: fixed;
+    z-index: 5;
+    top: 163vw; 
+    width: 45vw; 
+    left: 5vw; 
+
+}
+
+#ikon-signup {
+    position: fixed;
+    z-index: 5;
+    top: 152vw; 
+    width: 25vw; 
+    left: 24vw; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#ikon-signup:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 0.52vw rgba(0, 0, 0, 0.3); 
+}
+
+#ikon-infofooter {
+    position: fixed;
+    z-index: 5;
+    top: 150vw; 
+    width: 42vw; 
+    left: 55vw; 
+    height : 20vw;
+}
+
+.card-product {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-product:hover {
+    transform: scale(1.2); 
+    box-shadow: 0 0 1.04vw rgba(0, 0, 0, 0.5); 
+}
+
+.numtext {
+    color:red;
+    font-size: 1.04vw; 
+    padding: 0.52vw 0.63vw; 
+    position: fixed;
+    top: 13.5vw; 
+    left: 50vw;; 
+    transform: translateX(-50%); 
+    z-index: 100;
+}
+
+#cars_page{
+    position: fixed;
+    left: 45vw; 
+    top: 5.21vw; 
+    z-index: 2;
+    color: rgb(254, 250, 250);
+    font-size: 1.3vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: text-shadow 0.3s ease, font-size 0.3s ease;
+}
+
+#cars_page:hover {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.41vw; 
+    color:black;
+}
+
+#aboutus {
+    position: fixed;
+    left: 90vw; 
+    top: 5.21vw; 
+    z-index: 2;
+    color: rgb(254, 250, 250);
+    font-size: 1.3vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: text-shadow 0.3s ease, font-size 0.3s ease;
+}
+
+#aboutus:hover {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.41vw; 
+    color:black;
+}
+
+#showroom, #login {
+    position: fixed;
+    top: 5.21vw; 
+    z-index: 2;
+    color: rgb(254, 250, 250);
+    font-size: 1.3vw; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: text-shadow 0.3s ease, font-size 0.3s ease;
+}
+
+#showroom {
+    left: 77vw;
+}
+
+#login {
+    left: 60vw; 
+}
+
+#showroom:hover, #login:hover {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.41vw; 
+    color:black;
+}
+
+.list-product {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 38vw;
+    position: relative;
+    z-index: 0;
+    transition: top 0.3s ease;
+    top: 10vw;
+}
+
+.card-product {
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    margin: 2.6vw; 
+    padding: 0.78vw; 
+    border-radius: 0.60vw; 
+    box-sizing: border-box; 
+    align-items: center;
+    border: 0.20vw solid; 
+}
+
+#BugattiBorder {
+    width : 25vw;
+    z-index: 2;
+}
+
+#CivicBorder {
+    width : 23vw;
+    z-index: 2;
+}
+
+#PorcheBorder {
+    width : 25vw;
+    z-index: 2;
+}
+
+#MercedesBorder {
+    width : 27vw;
+    z-index: 2;
+}
+
+#RoyceBorder {
+    width : 23vw;
+    z-index: 2;
+}
+
+
+#background{
+    position : absolute;
+    top : 0vw;
+    left : 0vw;
+    width : 145vw;
+    z-index : -7;
+}
+
+
+
+@media only screen and (min-width : 768px){
+    
+    .content{
+       
+        #car-civic, #car-porche, #car-phantom, #car-bugatti {
+            width: 50vw;
+            height: 23vw; 
+            top: 2vw; 
+            left: 24vw; 
+            right: 15.63vw; 
+        }
+    }
+    
+    .list-product {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        margin-top: 32vw;
+        z-index: 0;
+        transition: top 0.3s ease;
+        top: 8vw;
+            .card-product {
+                display: flex; 
+                flex-direction: column; 
+                justify-content: center; 
+                align-items: center; 
+                margin: 2.6vw; 
+                padding: 0.78vw; 
+                border-radius: 0.60vw; 
+                box-sizing: border-box; 
+                align-items: center;
+                border: 0.10vw solid; 
+            }
+    }
+    
+    
+    .numtext {
+        color:red;
+        font-size: 1.04vw; 
+        padding: 0.52vw 0.63vw; 
+        top: 14.5vw; 
+        left: 50vw;; 
+        transform: translateX(-50%); 
+        z-index: 100;
+    }
+
+    #BugattiBorder {
+        width : 19vw;
+    }
+    
+    #CivicBorder {
+        width : 17vw;
+    }
+    
+    #PorcheBorder {
+        width : 19vw;
+    }
+    
+    #MercedesBorder {
+        width : 21vw;
+    }
+    
+    #RoyceBorder {
+        width : 17vw;
+    }
+
+    #AlphardBorder{
+        width : 19vw;
+    }
+
+    .footer_all{
+        top: 109vw; 
+        left: 0;
+        width: 100%;
+        z-index: 0;
+
+        #ikon-aboutus {
+           
+            z-index: 5;
+            top: 112vw; 
+            width: 12vw; 
+            left: 5vw ;  
+            height : 12vw;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-sosmed {
+           
+            z-index: 5;
+            top: 126vw; 
+            width: 45vw; 
+            left: 5vw; 
+        
+        }
+        
+        #ikon-signup {
+           
+            z-index: 5;
+            top: 115vw; 
+            width: 25vw; 
+            left: 24vw; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-infofooter {
+           
+            z-index: 5;
+            top: 112vw; 
+            width: 42vw; 
+            left: 55vw; 
+            height : 20vw;
+        }   
+    }
+}
+
+@media only screen and (min-width : 1000px){
+    
+    .content{
+       
+        #car-civic, #car-porche, #car-phantom, #car-bugatti {
+            width: 60vw;
+            height: 27vw; 
+            top: 0.2vw; 
+            left: 21vw; 
+            right: 15.63vw; 
+        }
+    }
+    
+    .list-product {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        margin-top: 25vw;
+        z-index: 0;
+        transition: top 0.3s ease;
+        top: 18vw;
+
+            .card-product {
+                display: flex; 
+                flex-direction: column; 
+                justify-content: center; 
+                align-items: center; 
+                margin: 2.6vw; 
+                padding: 0.78vw; 
+                border-radius: 0.60vw; 
+                box-sizing: border-box; 
+                align-items: center;
+                border: 0.10vw solid; 
+            }
+    }
+    
+    
+    .numtext {
+        color:red;
+        position : relative;
+        font-size: 1.04vw; 
+        padding: 0.52vw 0.63vw; 
+        top: 1.7vw; 
+        left: 50vw;; 
+        transform: translateX(-50%);
+        z-index: 100;
+    }
+
+    #BugattiBorder {
+        width : 19vw;
+    }
+    
+    #CivicBorder {
+        width : 17vw;
+    }
+    
+    #PorcheBorder {
+        width : 19vw;
+    }
+    
+    #MercedesBorder {
+        width : 21vw;
+    }
+    
+    #RoyceBorder {
+        width : 17vw;
+    }
+
+    #AlphardBorder{
+        width : 19vw;
+    }
+
+    .footer_all{
+        position : absolute;
+        top: 110vw; 
+        left: 0vw;
+        width: 100%;
+        height : 2vw;
+        z-index: 0;
+
+        #ikon-aboutus {
+            position : absolute;
+            z-index: 5;
+            top: 2.6vw; 
+            width: 12vw; 
+            left: 5vw ;  
+            height : 12vw;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-sosmed {
+            position : absolute;
+            z-index: 5;
+            top: 17vw; 
+            width: 45vw; 
+            left: 5vw; 
+        
+        }
+        
+        #ikon-signup {
+           
+            position : absolute;
+            z-index: 5;
+            top: 5vw; 
+            width: 25vw; 
+            left: 24vw; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-infofooter {
+           
+            position : absolute;
+            z-index: 5;
+            top: 4.75vw; 
+            width: 42vw; 
+            left: 55vw; 
+            height : 20vw;
+        }   
+    }
+
+    .header_font{
+        #cars_page{
+            
+            font-size: 1.7vw;
+           
+        }
+        
+        #aboutus {
+            font-size: 1.7vw;
+        }
+        
+        #showroom, #login {
+            font-size: 1.7vw; 
+        }
+    }
+}
+
+
+.merk_mobil {
+    font-size: 2vw;
+}
+
+.card-product {
+    width : 30vw;
+    margin: 2.6vw; 
+    border: 0.16vw solid; 
+    border-radius: 0.78vw; 
+    padding: 0.78vw; 
+    box-sizing: border-box; 
+    align-items: center;
+}
+
+#BugattiBorder{
+    top : 15vw;
+
+}
+
+.card-product img {
+    width: 100%;
+    height: auto;
+}
+
+.list-product.scrolled-up {
+    top: -5.21vw; 
+}

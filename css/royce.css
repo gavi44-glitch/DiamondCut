@@ -1,0 +1,358 @@
+#header {
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    left: 0;
+    height: 10vw; 
+    z-index: 1; 
+}
+#logo {
+    position: fixed;
+    top: 2.75vw; 
+    left: 3vw; 
+    width: 18.23vw; 
+    z-index: 2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header_font{
+    left : 17.71vw;
+}
+
+#logo:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 0.52vw rgba(0, 0, 0, 0.3); 
+}
+
+#tagline {
+    position: fixed;
+    z-index: 2;
+    top: 6.5vw; 
+    left: 3vw; 
+    width: 26.04vw; 
+}
+
+.content{
+    position : absolute;
+    top: 12vw;
+
+    #car-civic, #car-porche, #car-phantom, #car-bugatti {
+        position: absolute; 
+        width: 65vw;
+        height: 31.25vw; 
+        left: 17vw; 
+        right: 15.63vw; 
+    }
+}
+
+.footer_all{
+    position: fixed;
+    top: 143vw; 
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+#footer{
+    height: 40vw;
+    top: 140vw;
+}
+
+#ikon-aboutus {
+    position: fixed;
+    z-index: 5;
+    top: 149vw; 
+    width: 12vw; 
+    left: 5vw ;  
+    height : 12vw;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#ikon-aboutus:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 0.52vw rgba(0, 0, 0, 0.3); 
+}
+
+#ikon-sosmed {
+    position: fixed;
+    z-index: 5;
+    top: 163vw; 
+    width: 45vw; 
+    left: 5vw; 
+
+}
+
+#ikon-signup {
+    position: fixed;
+    z-index: 5;
+    top: 152vw; 
+    width: 25vw; 
+    left: 24vw; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#ikon-signup:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 0.52vw rgba(0, 0, 0, 0.3); 
+}
+
+#ikon-infofooter {
+    position: fixed;
+    z-index: 5;
+    top: 150vw; 
+    width: 42vw; 
+    left: 55vw; 
+    height : 20vw;
+}
+
+#cars_page{
+    position: fixed;
+    left: 45vw; 
+    top: 5.21vw; 
+    z-index: 2;
+    color: rgb(254, 250, 250);
+    font-size: 1.3vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: text-shadow 0.3s ease, font-size 0.3s ease;
+}
+
+#cars_page:hover {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.41vw; 
+    color:black;
+}
+
+#aboutus {
+    position: fixed;
+    left: 90vw; 
+    top: 5.21vw; 
+    z-index: 2;
+    color: rgb(254, 250, 250);
+    font-size: 1.3vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: text-shadow 0.3s ease, font-size 0.3s ease;
+}
+
+#aboutus:hover {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.41vw; 
+    color:black;
+}
+
+#showroom, #login {
+    position: fixed;
+    top: 5.21vw; 
+    z-index: 2;
+    color: rgb(254, 250, 250);
+    font-size: 1.3vw; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: text-shadow 0.3s ease, font-size 0.3s ease;
+}
+
+#showroom {
+    left: 77vw;
+}
+
+#login {
+    left: 60vw; 
+}
+
+#showroom:hover, #login:hover {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 1.41vw; 
+    color:black;
+}
+
+#background{
+    position : absolute;
+    top : 0vw;
+    left : 0vw;
+    width : 145vw;
+    z-index : -7;
+}
+
+#historybox1{
+    position : absolute;
+    width : 40vw;
+    top : 50vw;
+    left :57vw;
+    z-index: 1;
+}
+
+#historybox2{
+    position : absolute;
+    width : 40vw;
+    top : 50vw;
+    left :4vw;
+    z-index: 1;
+}
+
+#spesifikasi{
+    position : absolute;
+    z-index : 2;
+    top : 53vw;
+    width : 30vw;
+    left : 8vw;
+}
+
+#isiHistory1{
+    position: absolute;
+    top: 59vw; 
+    left: 6vw; 
+    text-align: justify;
+    font-size :2.0vw;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:aliceblue;
+    z-index:2;
+    width :36vw;
+}
+
+#fitur{
+    position : absolute;
+    z-index : 2;
+    top : 53vw;
+    width : 25vw;
+    left : 65vw;
+}
+
+#isiHistory2{
+    position: absolute;
+    top: 59vw; 
+    left: 60vw; 
+    text-align: justify;
+    font-size :2.0vw;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:aliceblue;
+    z-index:2;
+    width :36vw;
+}
+
+.numtext {
+    color:yellow;
+    font-size: 1.04vw; 
+    padding: 0.52vw 0.63vw; 
+    position: relative;
+    top: 5vw; 
+    left: 50vw;; 
+    transform: translateX(-50%); 
+    z-index: 1;
+}
+
+
+@media only screen and (min-width : 768px){
+    .footer_all{
+        top: 109vw; 
+        left: 0;
+        width: 100%;
+        z-index: 0;
+
+        #ikon-aboutus {
+           
+            z-index: 5;
+            top: 112vw; 
+            width: 12vw; 
+            left: 5vw ;  
+            height : 12vw;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-sosmed {
+           
+            z-index: 5;
+            top: 126vw; 
+            width: 45vw; 
+            left: 5vw; 
+        
+        }
+        
+        #ikon-signup {
+           
+            z-index: 5;
+            top: 115vw; 
+            width: 25vw; 
+            left: 24vw; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-infofooter {
+           
+            z-index: 5;
+            top: 112vw; 
+            width: 42vw; 
+            left: 55vw; 
+            height : 20vw;
+        }   
+    }
+}
+
+@media only screen and (min-width : 1000px){
+
+    .footer_all{
+        position : absolute;
+        top: 110vw; 
+        left: 0vw;
+        width: 100%;
+        height : 2vw;
+        z-index: 0;
+
+        #ikon-aboutus {
+            position : absolute;
+            z-index: 5;
+            top: 2.6vw; 
+            width: 12vw; 
+            left: 5vw ;  
+            height : 12vw;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-sosmed {
+            position : absolute;
+            z-index: 5;
+            top: 17vw; 
+            width: 45vw; 
+            left: 5vw; 
+        
+        }
+        
+        #ikon-signup {
+           
+            position : absolute;
+            z-index: 5;
+            top: 5vw; 
+            width: 25vw; 
+            left: 24vw; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        #ikon-infofooter {
+           
+            position : absolute;
+            z-index: 5;
+            top: 4.75vw; 
+            width: 42vw; 
+            left: 55vw; 
+            height : 20vw;
+        }   
+    }
+
+    #header{
+        z-index : 2;
+    }
+    .header_font{
+
+        #cars_page{
+            
+            font-size: 1.7vw;
+           
+        }
+        
+        #aboutus {
+            font-size: 1.7vw;
+        }
+        
+        #showroom, #login {
+            font-size: 1.7vw; 
+        }
+    }
+
+}

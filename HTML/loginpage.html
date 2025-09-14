@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loginpage</title>
+    <link rel="stylesheet" href="../css/loginpage.css">
+    <script src = "../js/scriptlogin.js"></script>
+</head>
+<body>
+
+    <img src="../images/backgorund.png" alt="" id="background">
+    <div class = "wrapper">
+        <div class = "container">
+
+            <div class = "title">Login-forms</div>
+
+            <form action="" method="GET" id = "login-form">
+                <div class="form">
+                <label for="">USERNAME</label>
+                <input type="text" name = "Name" id = "name" placeholder="Input your username"/>
+                </div>
+            
+
+            <div class="form">
+                <label for="">EMAIL</label>
+                <input type="email" name = "Email" id = "Email" placeholder="Input your email (@gmail.com)"/>
+            </div>
+
+            <div class="form">
+                <label for="">PHONE NUMBER</label>
+                <input type="Number" name = "Number" id = "Number" placeholder=""/>
+            </div>
+
+            <div class="form">
+                <label for="">PASSWORD</label>
+                <input type="password" name = "Password" id = "Pass" placeholder="Input your password"/>
+            </div>
+
+            <div class="form">
+                <label for="">CONFIRM PASSWORD</label>
+                <input type="password" name = "Confirm" id = "confirm" placeholder="Confirm your password"/>
+            </div>
+
+
+            <div class="form">
+                <div class="buttons">
+                    <button type = "reset"id="reset-btn" class="btn">Reset</button>
+                    <button type = "button" onclick ="validateAll()"id = "reserve-btn" class = "btn">Submit</button>
+                </div>
+            </div>
+        </form>
+        </div>
+    </div>
+
+    <div class="footer_all">
+        <img src="../images/footer.png" alt="" id="footer">
+            <a href="../HTML/aboutuspage.html">
+                <img src="../images/ikon-aboutus.png" alt="" id="ikon-aboutus">
+            </a>
+            <img src="../images/ikon sosmed.png" alt="" id="ikon-sosmed">
+            <a href="../HTML/loginpage.html">
+                <img src="../images/ikon signup.png" alt="" id="ikon-signup">
+            </a>
+            <img src="../images/ikon infofooter.png" alt="" id="ikon-infofooter">
+    </div>
+    
+            <img src="../images/header.png" alt="" id="header">
+            <a href="../HTML/Homepage.html">
+                <img src="../images/diamondCut.png" alt="" id="logo">
+            </a>
+            <img src="../images/tagline.png" alt="" id="tagline">
+               
+            <div class="header_font">
+                <a class="header_font" href="../HTML/carspage.html"id="cars_page">CARS PAGE</a>
+                <a class ="header_font" href="../HTML/aboutuspage.html" id="aboutus">ABOUT US</a>
+                <a class ="header_font"  href ="../HTML/showroom.html "id="showroom">SHOWROOM</a>
+                <a class ="header_font" href="../HTML/loginpage.html" id="login">LOGIN/SignUP</a>
+            
+            </div>
+
+</body>
+</html>
